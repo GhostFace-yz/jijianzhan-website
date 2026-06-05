@@ -1,0 +1,125 @@
+{
+  "name": "极简栈技术工作室 — Typography Tokens",
+  "description": "Single-font typographic system inspired by Runway's abcNormal. Inter serves as the primary external substitute.",
+  "fontFamily": {
+    "primary": "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+    "fallback": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    "display": "Inter, sans-serif",
+    "mono": "'SF Mono', 'Fira Code', 'JetBrains Mono', monospace"
+  },
+  "scale": {
+    "display": {
+      "size": "48px",
+      "sizeRem": "3rem",
+      "weight": 400,
+      "lineHeight": 1.0,
+      "letterSpacing": "-1.2px",
+      "usage": "Hero headline, maximum emphasis"
+    },
+    "sectionHeading": {
+      "size": "40px",
+      "sizeRem": "2.5rem",
+      "weight": 400,
+      "lineHeight": 1.0,
+      "letterSpacing": "-1px",
+      "usage": "Section titles (h2)"
+    },
+    "subHeading": {
+      "size": "36px",
+      "sizeRem": "2.25rem",
+      "weight": 400,
+      "lineHeight": 1.0,
+      "letterSpacing": "-0.9px",
+      "usage": "Secondary section markers"
+    },
+    "cardTitle": {
+      "size": "24px",
+      "sizeRem": "1.5rem",
+      "weight": 400,
+      "lineHeight": 1.0,
+      "letterSpacing": "normal",
+      "usage": "Card headings, article titles"
+    },
+    "featureTitle": {
+      "size": "20px",
+      "sizeRem": "1.25rem",
+      "weight": 400,
+      "lineHeight": 1.0,
+      "letterSpacing": "normal",
+      "usage": "Small headings, feature labels"
+    },
+    "body": {
+      "size": "16px",
+      "sizeRem": "1rem",
+      "weight": 400,
+      "lineHeight": 1.5,
+      "letterSpacing": "-0.16px",
+      "usage": "Standard body text, nav links"
+    },
+    "bodyLarge": {
+      "size": "18px",
+      "sizeRem": "1.125rem",
+      "weight": 400,
+      "lineHeight": 1.5,
+      "letterSpacing": "-0.18px",
+      "usage": "Lead paragraphs, emphasized body"
+    },
+    "caption": {
+      "size": "14px",
+      "sizeRem": "0.875rem",
+      "weight": 500,
+      "lineHeight": 1.43,
+      "letterSpacing": "0.35px",
+      "textTransform": "uppercase",
+      "usage": "Section labels, metadata, tags"
+    },
+    "small": {
+      "size": "13px",
+      "sizeRem": "0.8125rem",
+      "weight": 400,
+      "lineHeight": 1.3,
+      "letterSpacing": "-0.16px",
+      "usage": "Compact descriptions, secondary info"
+    },
+    "micro": {
+      "size": "11px",
+      "sizeRem": "0.6875rem",
+      "weight": 450,
+      "lineHeight": 1.3,
+      "letterSpacing": "normal",
+      "textTransform": "uppercase",
+      "usage": "Tiny labels, micro tags"
+    }
+  },
+  "principles": [
+    "Single typeface commitment: Inter handles every text role",
+    "Tight line-height everywhere: 1.0 for display, 1.3–1.5 for body",
+    "Negative tracking as default for display and body text",
+    "Uppercase with positive letter-spacing for navigational labels",
+    "Weight range: 400–600 only; 450 used for precision micro labels",
+    "No font-family switching across the interface"
+  ],
+  "responsive": {
+    "mobile": {
+      "display": "32px",
+      "sectionHeading": "28px",
+      "subHeading": "24px",
+      "cardTitle": "20px",
+      "body": "16px"
+    },
+    "tablet": {
+      "display": "40px",
+      "sectionHeading": "36px",
+      "subHeading": "32px",
+      "cardTitle": "22px",
+      "body": "16px"
+    },
+    "desktop": {
+      "display": "48px",
+      "sectionHeading": "40px",
+      "subHeading": "36px",
+      "cardTitle": "24px",
+      "body": "16px"
+    }
+  }
+}

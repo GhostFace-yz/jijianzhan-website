@@ -1,0 +1,23 @@
+[
+  {
+    "id": "miniprogram",
+    "title": "小程序开发",
+    "description": "微信小程序、支付宝小程序、抖音小程序等多平台适配。从需求梳理到上线运营，提供一站式解决方案，让你的业务快速触达用户。",
+    "icon": "Smartphone",
+    "tags": ["微信小程序", "uni-app", "Taro"]
+  },
+  {
+    "id": "webapp",
+    "title": "Web 应用开发",
+    "description": "响应式企业官网、SaaS 平台、电商平台、内容管理系统。采用现代前端技术栈，确保高性能、可维护、可扩展的 Web 应用交付。",
+    "icon": "Globe",
+    "tags": ["React", "Vue", "Next.js"]
+  },
+  {
+    "id": "management",
+    "title": "管理系统开发",
+    "description": "企业内部管理系统、CRM、ERP、数据可视化大屏。针对业务流程深度定制，提升团队效率，让数据驱动决策。",
+    "icon": "LayoutDashboard",
+    "tags": ["Node.js", "MySQL", "可视化"]
+  }
+]

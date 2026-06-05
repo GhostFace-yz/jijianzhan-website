@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS 预览</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #f0f0f0;
+        }
+        .preview-box {
+            padding: 60px;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+        }
+        .label {
+            color: #666;
+            font-size: 14px;
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+        .dark-bg {
+            background: #1a1a1a !important;
+        }
+    </style>
+</head>
+<body>
+    <div class="preview-box">
+        <div class="label">浅色模式（默认）</div>
+        <!-- 你的代码 -->
+        <div class="h-5 w-6 shrink-0 rounded-tl-sm rounded-tr-lg rounded-br-sm rounded-bl-lg bg-black flex justify-around items-center">
+            <div class="h-4 w-0.5 bg-white rounded-lg rotate-45"></div>
+            <div class="h-4 w-0.5 bg-white rounded-lg rotate-45"></div>
+        </div>
+
+        <div style="margin-top: 20px;" class="label">深色模式（dark:bg-white）</div>
+        <div class="h-5 w-6 shrink-0 rounded-tl-sm rounded-tr-lg rounded-br-sm rounded-bl-lg bg-white flex justify-around items-center" style="outline: 1px dashed #ccc;">
+            <div class="h-4 w-0.5 bg-black rounded-lg rotate-45"></div>
+            <div class="h-4 w-0.5 bg-black rounded-lg rotate-45"></div>
+        </div>
+
+        <div style="margin-top: 20px;" class="label">放大 5 倍查看细节</div>
+        <div style="transform: scale(5); margin: 40px;">
+            <div class="h-5 w-6 shrink-0 rounded-tl-sm rounded-tr-lg rounded-br-sm rounded-bl-lg bg-black flex justify-around items-center">
+                <div class="h-4 w-0.5 bg-white rounded-lg rotate-45"></div>
+                <div class="h-4 w-0.5 bg-white rounded-lg rotate-45"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

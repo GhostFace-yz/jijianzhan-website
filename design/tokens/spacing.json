@@ -1,0 +1,67 @@
+{
+  "name": "极简栈技术工作室 — Spacing Tokens",
+  "description": "Base-8 spacing system inspired by Runway's editorial layout. Generous section spacing creates cinema-grade breathing room.",
+  "baseUnit": "8px",
+  "scale": {
+    "0": "0px",
+    "0.5": "4px",
+    "0.75": "6px",
+    "1": "8px",
+    "1.5": "12px",
+    "2": "16px",
+    "2.5": "20px",
+    "3": "24px",
+    "3.5": "28px",
+    "4": "32px",
+    "5": "40px",
+    "6": "48px",
+    "8": "64px",
+    "9.75": "78px",
+    "10": "80px",
+    "12": "96px",
+    "16": "128px"
+  },
+  "semantic": {
+    "section": {
+      "sm": "48px",
+      "md": "64px",
+      "lg": "96px",
+      "xl": "128px"
+    },
+    "component": {
+      "xs": "4px",
+      "sm": "8px",
+      "md": "16px",
+      "lg": "24px",
+      "xl": "32px"
+    },
+    "container": {
+      "maxWidth": "1600px",
+      "paddingMobile": "24px",
+      "paddingTablet": "48px",
+      "paddingDesktop": "64px"
+    }
+  },
+  "layout": {
+    "grid": {
+      "columns": 12,
+      "gapMobile": "16px",
+      "gapTablet": "24px",
+      "gapDesktop": "32px"
+    },
+    "breakpoints": {
+      "mobile": "< 640px",
+      "tablet": "640px - 768px",
+      "smallDesktop": "768px - 1024px",
+      "desktop": "1024px - 1280px",
+      "largeDesktop": "1280px - 1600px"
+    }
+  },
+  "principles": [
+    "Base unit of 8px for all spacing decisions",
+    "Generous section vertical spacing (48-128px) creates cinema-grade breathing",
+    "Component gaps: 16-24px for tight groupings",
+    "Container max-width: 1600px for cinema-wide experience",
+    "Asymmetric editorial grids with mixed-size image layouts"
+  ]
+}
